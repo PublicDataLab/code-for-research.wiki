@@ -27,8 +27,8 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
 ### Facebook
 
-
-  * [CrowdTangle](https://chrome.google.com/webstore/detail/crowdtangle-link-checker/klakndphagmmfkpelfkgjbkimjihpmkh/)
+  * [CrowdTangle](https://chrome.google.com/webstore/detail/crowdtangle-link-checker/klakndphagmmfkpelfkgjbkimjihpmkh/) browser extension
+  * https://www.crowdtangle.com/
 
 ## Data Analysis
 
