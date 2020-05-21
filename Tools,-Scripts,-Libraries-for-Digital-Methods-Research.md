@@ -11,6 +11,7 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
   * TCAT: https://github.com/digitalmethodsinitiative/dmi-tcat/wiki
   * Tweepy: https://www.tweepy.org/
+  * https://medialab.sciencespo.fr/en/tools/gazouilloire/
 
 ### YouTube
 
