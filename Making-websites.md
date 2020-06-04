@@ -36,4 +36,7 @@ Some links for different free services and open source libraries for making webs
 
 # Free hosting services
 
-* https://neocities.org/
+* http://wordpress.com/ - hosting based on Wordpress software
+* https://neocities.org/ - "free static web hosting and tools that allow you to create your own web site"
+* http://medium.com/
+* http://tumblr.com/
