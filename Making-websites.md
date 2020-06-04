@@ -12,7 +12,7 @@ Some links for different free services and open source libraries for making webs
 * https://jekyllrb.com/
 * http://blog.danwin.com/complex-open-source-jekyll-websites-in-the-wild/ - examples of Jeckyll websites in the context of teaching at Stanford
 
-## Gatsby
+## Gatsby
 
 * https://www.gatsbyjs.org/
 
