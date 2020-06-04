@@ -7,7 +7,7 @@ Some links for different free services and open source libraries for making webs
 * https://gohugo.io/
 * https://georgecushen.com/create-your-website-with-hugo/ - template for academic websites
 
-## Jeckyll
+## Jekyll
 
 * https://jekyllrb.com/
 * http://blog.danwin.com/complex-open-source-jekyll-websites-in-the-wild/ - examples of Jeckyll websites in the context of teaching at Stanford
