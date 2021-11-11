@@ -9,6 +9,8 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
 ### Twitter
 
+  * 4CAT: https://github.com/digitalmethodsinitiative/4cat
+  * twarc: https://twarc-project.readthedocs.io/en/latest/
   * TCAT: https://github.com/digitalmethodsinitiative/dmi-tcat/wiki
     * Introductory video: https://www.youtube.com/watch?v=ex97eoorUeo 
     * Code: https://github.com/digitalmethodsinitiative/dmi-tcat 
