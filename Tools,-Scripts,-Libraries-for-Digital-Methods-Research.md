@@ -38,6 +38,10 @@ An evolving collection of tools, scripts and libraries for digital methods resea
     * Wiki page: https://wiki.digitalmethods.net/Dmi/ToolNetvizz 
     * Code: https://github.com/bernorieder/netvizz 
 
+### Search
+
+  * Google Bookmarklets browser extension: https://medialab.sciencespo.fr/en/tools/google-bookmarklets/
+
 ## Data Analysis
 
   * https://openrefine.org/
@@ -56,3 +60,4 @@ Simple, web-based, free and/or open-source data visualisation tools.
   * [DataWrapper](https://www.datawrapper.de) - [open-source tool](https://github.com/datawrapper/datawrapper) originally created by and for journalists and media organisations;
   * [Flourish](http://flourish.studio) - free web-based tool to "explore and explain your data with stunning visualizations and stories".
   * [Sigma.js](http://sigmajs.org/) - JavaScript library for publishing network graphs on the web;
+  * [Retina](https://ouestware.gitlab.io/retina) - "Retina is a web application that helps you share your graph visualizations online."
