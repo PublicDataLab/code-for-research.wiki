@@ -28,6 +28,7 @@ An evolving collection of tools, scripts and libraries for digital methods resea
   * https://github.com/rarcega/instagram-scraper
   * https://blog.apify.com/scrape-instagram-posts-comments-and-more-21d05506aeb3
   * https://helpcenter.octoparse.com/hc/en-us/articles/360018842071-Scrape-data-on-Instagram
+  * https://github.com/digitalmethodsinitiative/zeeschuimer
 
 ### Facebook
 
@@ -37,6 +38,11 @@ An evolving collection of tools, scripts and libraries for digital methods resea
     * Video tutorial: https://www.youtube.com/watch?v=dfoYAPistYg 
     * Wiki page: https://wiki.digitalmethods.net/Dmi/ToolNetvizz 
     * Code: https://github.com/bernorieder/netvizz 
+
+### TikTok
+
+  * https://github.com/dfreelon/pyktok
+  * https://github.com/digitalmethodsinitiative/zeeschuimer
 
 ### Search
 
