@@ -9,7 +9,7 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
 ### Multi-platform
 
-  * https://github.com/strohne/Facepager
+  * https://github.com/strohne/Facepager - tutorials [here](https://www.youtube.com/watch?v=b2rUxb3X4ho) and [here](https://www.youtube.com/watch?v=hUffKYjI7W8)
   * https://github.com/digitalmethodsinitiative/zeeschuimer
   * 4CAT: https://github.com/digitalmethodsinitiative/4cat
 
