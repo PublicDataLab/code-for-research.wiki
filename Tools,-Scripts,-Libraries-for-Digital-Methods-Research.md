@@ -7,6 +7,12 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
 ## Data collection
 
+### Multi-platform
+
+  * https://github.com/strohne/Facepager
+  * https://github.com/digitalmethodsinitiative/zeeschuimer
+  * 4CAT: https://github.com/digitalmethodsinitiative/4cat
+
 ### Twitter
 
   * 4CAT: https://github.com/digitalmethodsinitiative/4cat
