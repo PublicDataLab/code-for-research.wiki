@@ -4,6 +4,8 @@ An evolving collection of tools, scripts and libraries for digital methods resea
 
   * Tools from the [Digital Methods Initiative](http://tools.digitalmethods.net)
   * Tools from the [médialab at Sciences Po, Paris](http://tools.medialab.sciences-po.fr)
+  * [List of Digital Research Tools (for New Media and Internet-Related Research)](https://docs.google.com/spreadsheets/d/1GHh7rw1XQqla9xvXg9hTNm67TGmeOXTu_Og_thIO8QI/edit#gid=1084385301) - University of Amsterdam
+  * [List of Digital Tools](https://anthbrtn.com/digital-methods.html) - from Anthony Glyn Burton and Greg Elmer
 
 ## Data collection
 
